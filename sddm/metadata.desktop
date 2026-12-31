@@ -1,0 +1,8 @@
+[SddmGreeterTheme]
+Name=VirtuaVerse
+Description=Pixel-art account carousel beneath the VirtuaVerse skyline
+Type=sddm-theme
+Version=1.0
+MainScript=Main.qml
+Theme-Id=virtuaverse
+QtVersion=6

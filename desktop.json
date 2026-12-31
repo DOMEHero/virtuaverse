@@ -1,0 +1,11 @@
+{
+  "i3/config": "i3/config",
+  "polybar/config": "polybar/config",
+  "polybar/launch.sh": "polybar/launch.sh",
+  "virtuaverse/rofi/config.rasi": "rofi/config.rasi",
+  "virtuaverse/rofi/themes/my_theme.rasi": "rofi/themes/my_theme.rasi",
+  "virtuaverse/kitty.conf": "kitty/kitty.conf",
+  "cava/config": "cava/config",
+  "ncmpcpp/config": "ncmpcpp/config",
+  "virtuaverse/wallpaper.png": "images/wallpaper.png"
+}
